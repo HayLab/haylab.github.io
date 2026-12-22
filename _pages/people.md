@@ -9,13 +9,13 @@ nav: true
 
 <div class="row">
   <div class="col">
-    {% include figure.html path="assets/img/Bruce.jpg" class="img-fluid rounded z-depth-1" %}
+    {% include figure.html path="assets/img/BruceHayTurtle2.jpg" class="img-fluid rounded z-depth-1" %}
     <strong>
       <center>
         Bruce Hay
       </center>
     </strong><br>
-    Professor and Principle Investigator, PhD
+    Professor and Principle Investigator, sometimes turtle enthusiast, PhD
   </div>
 
   <div class="col">
