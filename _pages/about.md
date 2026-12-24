@@ -1,5 +1,5 @@
 ---
-layout: About
+layout: about
 permalink: /
 title: About
 priority: 1
