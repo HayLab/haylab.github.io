@@ -15,7 +15,7 @@ nav: true
         Bruce Hay
       </center>
     </strong><br>
-    Professor and Principle Investigator, sometimes turtle enthusiast, PhD
+    Professor and Principal Investigator, sometimes turtle enthusiast, PhD
   </div>
 
   <div class="col">
