@@ -15,5 +15,5 @@ nav: true
         Bruce Hay
       </center>
     </strong><br>
-    Professor and Principle Investigator, PhD
+    Professor and Principal Investigator, PhD
   </div>
